@@ -5,6 +5,10 @@ date: {YYYY-MM-DD when the decision was last updated}
 decision-makers: {list everyone involved in the decision}
 consulted: {list everyone whose opinions are sought (typically subject-matter experts); and with whom there is a two-way communication}
 informed: {list everyone who is kept up-to-date on progress; and with whom there is a one-way communication}
+type: "{classification of decision, e.g., by level of abstraction (pattern/tactic vs. technology), by viewpoint and/or perspective (4+1, Rozanski/Woods), …}"
+tags:
+  - "{tag 1}"
+  - "… <!-- numbers of tags can vary -->"
 ---
 
 # {short title, representative of solved problem and found solution}
