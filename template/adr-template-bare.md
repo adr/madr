@@ -22,7 +22,9 @@ informed:
 
 ## Decision Outcome
 
-Chosen option: "", because
+We chose option "", because
+
+We rejected option "", because
 
 ### Consequences
 

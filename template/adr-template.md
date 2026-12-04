@@ -29,11 +29,15 @@ informed: {list everyone who is kept up-to-date on progress; and with whom there
 
 ## Decision Outcome
 
-Chosen option: "{title of option 1}", because {justification. e.g., only option, which meets k.o. criterion decision driver | which resolves force {force} | … | comes out best (see below)}.
+We chose option "{title of option 1}", because {justification. e.g., only option, which addresses k.o. criterion decision driver | which resolves force {force} well | … | comes out best in option comparison (see below)}.
+
+<!-- This is an optional element. Feel free to remove. Repeat for each rejected option. -->
+We rejected option "{title of option n}", because {justification. e.g., option does not address k.o. criterion decision driver | resolves force {force} less well than chosen option | … | comes out second or worse (see below)}.
 
 <!-- This is an optional element. Feel free to remove. -->
 ### Consequences
 
+<!-- Consequences apply to entire decision outcome, both chosen and rejected options. -->
 * Good, because {positive consequence, e.g., improvement of one or more desired qualities, …}
 * Bad, because {negative consequence, e.g., compromising one or more desired qualities, …}
 * … <!-- numbers of consequences can vary -->
